@@ -15,14 +15,14 @@ export default function Research() {
           <ResearchGrid />
         </div>
       </section>
-      <section className="border-t border-white/10 py-32">
+      <section className="border-t border-white/10 py-24">
         <div className="wrap">
           <SectionHead eyebrow="Method" lines={["How we work."]} />
-          <ol className="mt-16 grid gap-px bg-white/10 md:grid-cols-4">
+          <ol className="mt-12 grid gap-px bg-white/10 md:grid-cols-4">
             {PROCESS.map((p, i) => (
               <Reveal as="li" key={p.step} delay={i * 0.08} className="relative bg-black p-8">
                 <span className="mono text-mute">STEP {String(i + 1).padStart(2, "0")}</span>
-                <p className="mt-16 text-3xl font-semibold tracking-[-0.03em]">{p.step}</p>
+                <p className="mt-12 display text-xl">{p.step}</p>
                 <p className="mt-3 text-soft">{p.text}</p>
               </Reveal>
             ))}

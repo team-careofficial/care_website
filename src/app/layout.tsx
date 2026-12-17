@@ -1,11 +1,16 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/inter-tight";
 import "@fontsource/michroma";
+import "@fontsource/orbitron/500.css";
+import "@fontsource/orbitron/600.css";
+import "@fontsource/orbitron/700.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { Intro } from "@/components/Intro";
+import { RouteTransition } from "@/components/RouteTransition";
 import { SITE, VENTURES } from "@/content/site";
 
 export const metadata: Metadata = {
@@ -51,6 +56,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
+        <Intro />
+        <RouteTransition />
         <Nav />
         <main id="main">{children}</main>
         <Footer />

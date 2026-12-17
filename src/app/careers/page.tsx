@@ -17,14 +17,14 @@ export default function Careers() {
             <ul className="divide-y divide-white/10 border-y border-white/10">
               {CAREER_AREAS.map((a, i) => (
                 <Reveal as="li" key={a} delay={i * 0.05} className="flex items-center justify-between py-6">
-                  <span className="text-2xl font-medium tracking-[-0.02em]">{a}</span>
+                  <span className="text-lg font-medium">{a}</span>
                   <span className="mono text-mute">0{i + 1}</span>
                 </Reveal>
               ))}
             </ul>
           </div>
           <Reveal className="self-start border border-white/15 p-10 lg:col-span-5 lg:col-start-8">
-            <p className="text-3xl font-semibold tracking-[-0.03em]">Register your interest</p>
+            <p className="display text-xl">Register your interest</p>
             <p className="mt-4 text-soft">Tell us who you are and what you want to build. We will reach out when a role opens.</p>
             <Link href="/contact?topic=general" className="btn btn-primary mt-8">Get in touch →</Link>
           </Reveal>

@@ -78,7 +78,7 @@ export function Cube({ size: maxSize = 220, active = null, labels = {} }: Props)
         {faces.map((t, i) => (
           <div
             key={i}
-            className="absolute inset-0 border border-white/40 bg-white/[0.025]"
+            className="absolute inset-0 border border-ice/40 bg-white/[0.02] shadow-[inset_0_0_30px_rgba(159,211,255,0.06)]"
             style={{
               transform: t,
               backgroundImage:
@@ -95,7 +95,7 @@ export function Cube({ size: maxSize = 220, active = null, labels = {} }: Props)
               className="absolute left-1/2 top-1/2 flex items-center justify-end"
               style={{ width: len, height: 1, transform: t, transformStyle: "preserve-3d" }}
             >
-              <span className={`absolute inset-0 transition-all duration-500 ${on ? "bg-white" : active ? "bg-white/15" : "bg-white/45"}`} style={{ height: on ? 2 : 1 }} />
+              <span className={`absolute inset-0 transition-all duration-500 ${on ? "bg-ice glow-line" : active ? "bg-white/15" : "bg-white/45"}`} style={{ height: on ? 2 : 1 }} />
               <span
                 className={`mono relative translate-x-8 whitespace-nowrap text-[11px] uppercase tracking-[0.16em] transition-opacity duration-500 ${on || !active ? "opacity-100" : "opacity-30"}`}
               >

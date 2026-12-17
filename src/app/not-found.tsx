@@ -6,7 +6,7 @@ export default function NotFound() {
       <div className="grid-bg absolute inset-0" />
       <div className="wrap relative">
         <p className="mono text-mute">ERROR 404 · COORDINATES NOT FOUND</p>
-        <h1 className="display mt-6 text-[clamp(48px,9vw,140px)]">Off the grid.</h1>
+        <h1 className="display h-page mt-6">Off the grid.</h1>
         <Link href="/" className="btn btn-primary mt-10">Back to home →</Link>
       </div>
     </section>

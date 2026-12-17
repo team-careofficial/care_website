@@ -21,11 +21,11 @@ export default function Impact() {
                 <Image src={v.logo} alt="" width={80} height={80} className="h-14 w-auto object-contain" />
                 <StatusBadge status={v.status} />
               </div>
-              <h2 className="mt-14 text-4xl font-semibold tracking-[-0.03em]">{v.name}</h2>
+              <h2 className="mt-14 display text-2xl">{v.name}</h2>
               {v.body.map((p) => (
                 <p key={p} className="mt-4 text-soft">{p}</p>
               ))}
-              <Link href={`/ventures/${v.slug}`} className="link-underline mt-8 inline-block text-sm font-semibold uppercase tracking-[0.14em]">Learn more →</Link>
+              <Link href={`/ventures/${v.slug}`} className="link-underline link-cta mt-8 inline-block text-ice">Learn more →</Link>
             </Reveal>
           ))}
         </div>
@@ -37,7 +37,7 @@ export default function Impact() {
             {IMPACT_COMMITMENTS.map((c, i) => (
               <Reveal as="li" key={c} delay={i * 0.04} className="grid grid-cols-12 py-6">
                 <span className="mono col-span-2 text-mute sm:col-span-1">{String(i + 1).padStart(2, "0")}</span>
-                <span className="col-span-10 text-2xl font-medium tracking-[-0.02em]">{c}</span>
+                <span className="col-span-10 text-lg font-medium">{c}</span>
               </Reveal>
             ))}
           </ol>

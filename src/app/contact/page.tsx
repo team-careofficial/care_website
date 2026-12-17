@@ -18,12 +18,12 @@ export default async function Contact({ searchParams }: Props) {
           <aside className="space-y-10 lg:col-span-4">
             <div>
               <p className="eyebrow mb-3">Location</p>
-              <p className="text-xl">{SITE.location}</p>
+              <p className="text-base">{SITE.location}</p>
             </div>
             {SITE.email && (
               <div>
                 <p className="eyebrow mb-3">Email</p>
-                <a href={`mailto:${SITE.email}`} className="link-underline text-xl">{SITE.email}</a>
+                <a href={`mailto:${SITE.email}`} className="link-underline text-base">{SITE.email}</a>
               </div>
             )}
             <div>

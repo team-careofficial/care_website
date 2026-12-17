@@ -1,5 +1,6 @@
 "use client";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 
 type Props = { children: ReactNode; delay?: number; y?: number; className?: string; as?: "div" | "li" | "section" | "article" };
@@ -54,5 +55,37 @@ export function ClipReveal({ children, className }: { children: ReactNode; class
     >
       {children}
     </motion.div>
+  );
+}
+
+/** Eyebrow text that "decodes" from random glyphs, like a HUD readout. */
+export function Scramble({ text, className, delay = 0 }: { text: string; className?: string; delay?: number }) {
+  const reduce = useReducedMotion();
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true, margin: "0px 0px -10% 0px" });
+  const [out, setOut] = useState(text);
+  useEffect(() => {
+    if (!inView || reduce) return;
+    const glyphs = "ABCDEFGHJKLMNPQRSTUVWXYZ0123456789/<>#";
+    let frame = 0;
+    let raf = 0;
+    const start = performance.now() + delay * 1000;
+    const total = 26;
+    const tick = (t: number) => {
+      if (t >= start) {
+        frame++;
+        const done = Math.floor((frame / total) * text.length);
+        setOut(text.split("").map((c, i) => (i < done || c === " " ? c : glyphs[(Math.random() * glyphs.length) | 0])).join(""));
+      } else setOut(text.replace(/[^ ]/g, "·"));
+      if (frame < total) raf = requestAnimationFrame(tick);
+      else setOut(text);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [inView, reduce, text, delay]);
+  return (
+    <span ref={ref} className={className} aria-label={text}>
+      <span aria-hidden="true">{out}</span>
+    </span>
   );
 }

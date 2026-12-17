@@ -28,7 +28,7 @@ export default async function VenturePage({ params }: Params) {
   const next = VENTURES[(i + 1) % VENTURES.length];
   return (
     <>
-      <section className="relative overflow-hidden border-b border-white/10 pb-24 pt-44">
+      <section className="relative overflow-hidden border-b border-white/10 pb-24 pt-36">
         <div className="grid-bg absolute inset-0" />
         <div className="wrap relative grid gap-16 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
@@ -37,8 +37,8 @@ export default async function VenturePage({ params }: Params) {
               <span className="text-mute">/</span>
               <StatusBadge status={v.status} />
             </Reveal>
-            <LineReveal as="h1" lines={[v.name]} className="display mt-8 text-[clamp(52px,9vw,140px)]" />
-            <Reveal delay={0.2} className="mt-8 max-w-xl text-xl text-soft">
+            <LineReveal as="h1" lines={[v.name]} className="display h-page mt-6" />
+            <Reveal delay={0.2} className="mt-8 lead max-w-xl">
               <p>{v.summary}</p>
             </Reveal>
           </div>
@@ -49,7 +49,7 @@ export default async function VenturePage({ params }: Params) {
       </section>
       <section className="border-b border-white/10 py-28">
         <div className="wrap grid gap-16 lg:grid-cols-12">
-          <div className="space-y-6 text-lg leading-relaxed text-soft lg:col-span-7">
+          <div className="space-y-6 lead lg:col-span-7">
             {v.body.map((p) => (
               <Reveal key={p}><p>{p}</p></Reveal>
             ))}
@@ -85,7 +85,7 @@ export default async function VenturePage({ params }: Params) {
         <Link href={`/ventures/${next.slug}`} className="wrap group flex items-center justify-between py-16">
           <span>
             <span className="eyebrow">Next venture</span>
-            <span className="mt-3 block text-4xl font-semibold tracking-[-0.03em] transition-transform duration-500 group-hover:translate-x-3 sm:text-6xl">{next.name}</span>
+            <span className="mt-3 block display text-2xl transition-transform duration-500 group-hover:translate-x-3 sm:text-3xl">{next.name}</span>
           </span>
           <Image src={next.logo} alt="" width={80} height={80} className="h-14 w-auto opacity-60 transition-opacity group-hover:opacity-100" />
         </Link>

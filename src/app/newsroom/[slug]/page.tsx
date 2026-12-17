@@ -33,16 +33,16 @@ export default async function Article({ params }: Params) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <article className="border-b border-white/10 pb-24 pt-44">
+      <article className="border-b border-white/10 pb-24 pt-36">
         <div className="wrap max-w-4xl">
           <Reveal className="flex flex-wrap items-center gap-4">
             <Link href="/newsroom" className="eyebrow link-underline">Newsroom</Link>
             <span className="text-mute">/</span>
             <span className="eyebrow">{n.category}</span>
           </Reveal>
-          <LineReveal as="h1" lines={[n.title]} className="mt-8 text-[clamp(36px,5.6vw,76px)] font-semibold leading-[1.02] tracking-[-0.035em]" />
+          <LineReveal as="h1" lines={[n.title]} className="display h-page mt-6 !normal-case" />
           <p className="mono mt-8 text-mute">{n.date}</p>
-          <div className="mt-14 space-y-6 border-t border-white/10 pt-14 text-xl leading-relaxed text-soft">
+          <div className="mt-14 space-y-5 border-t border-white/10 pt-10 lead">
             {n.body.map((p) => (
               <Reveal key={p}><p>{p}</p></Reveal>
             ))}

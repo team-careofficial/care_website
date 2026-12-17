@@ -46,7 +46,7 @@ export function Nav() {
                 <li key={n.href}>
                   <Link
                     href={n.href}
-                    className={`text-[13px] font-medium tracking-[0.06em] transition-colors hover:text-white ${path.startsWith(n.href) ? "text-white" : "text-soft"}`}
+                    className={`relative text-[12.5px] tracking-[0.04em] transition-colors hover:text-white ${path.startsWith(n.href) ? "text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-full after:bg-ice" : "text-soft"}`}
                   >
                     {n.label}
                   </Link>
@@ -59,7 +59,7 @@ export function Nav() {
             onClick={() => setOpen((o) => !o)}
             aria-expanded={open}
             aria-controls="site-menu"
-            className="group flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.2em]"
+            className="group flex items-center gap-3 font-[family-name:var(--font-wide)] text-[9.5px] uppercase tracking-[0.28em]"
           >
             <span className="hidden sm:inline">{open ? "Close" : "Menu"}</span>
             <span className="relative block h-3 w-7">
@@ -96,7 +96,7 @@ export function Nav() {
                       className="border-b border-white/10"
                     >
                       <Link href={n.href} className="group flex items-baseline justify-between py-3">
-                        <span className="text-[clamp(28px,4.2vw,56px)] font-semibold uppercase leading-none tracking-[-0.03em] text-white/80 transition-colors group-hover:text-white">
+                        <span className="display text-[clamp(18px,2.4vw,30px)] leading-none text-white/70 transition-all duration-500 group-hover:translate-x-2 group-hover:text-ice">
                           {n.label}
                         </span>
                         <span className="mono text-mute">{String(i + 1).padStart(2, "0")}</span>
@@ -121,7 +121,7 @@ export function Nav() {
                     </li>
                   ))}
                 </ul>
-                <p className="mt-14 text-2xl font-semibold uppercase tracking-[-0.02em]">Engineering the future.</p>
+                <p className="display mt-14 text-lg">Engineering the future.</p>
                 <p className="mt-2 text-sm text-mute">Built in Bangladesh. Designed for the World.</p>
               </motion.div>
             </div>

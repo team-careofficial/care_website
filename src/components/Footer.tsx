@@ -8,7 +8,7 @@ export function Footer() {
     <footer className="relative border-t border-white/10 bg-black">
       <div className="wrap grid gap-14 py-20 md:grid-cols-12">
         <div className="md:col-span-4">
-          <Image src="/brand/qube-logo.png" alt="QUBE Ventures Limited" width={678} height={431} className="h-auto w-48" />
+          <Image src="/brand/qube-logo.png" alt="QUBE Ventures Limited" width={678} height={431} className="h-auto w-40" />
           <p className="mt-8 max-w-xs text-sm leading-relaxed text-mute">
             {SITE.tagline} {SITE.statement}
           </p>

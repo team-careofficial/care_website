@@ -27,16 +27,16 @@ export function FoundersCube({ detailed = false }: { detailed?: boolean }) {
             >
               <div className="relative flex h-24 w-20 items-center justify-center overflow-hidden border border-white/15 bg-carbon grayscale sm:h-32 sm:w-28">
                 <div className="grid-bg absolute inset-0 opacity-80" />
-                <span className="relative text-2xl font-semibold tracking-[-0.03em] text-white/70">{f.initials}</span>
+                <span className="display relative text-lg text-white/70">{f.initials}</span>
                 <span className="mono absolute bottom-1 text-[8px] uppercase tracking-[0.1em] text-mute">Portrait</span>
               </div>
               <div>
                 <p className="mono text-mute">
                   AXIS {f.axis} · {f.axisLabel.toUpperCase()}
                 </p>
-                <p className="mt-2 text-2xl font-semibold tracking-[-0.02em]">{f.name}</p>
+                <p className="h-card mt-2">{f.name}</p>
                 <p className="eyebrow mt-1 !text-[10px]">{f.role}</p>
-                {detailed && <p className="mt-4 max-w-md text-soft">{f.bio}</p>}
+                {detailed && <p className="mt-3 max-w-md text-sm text-soft">{f.bio}</p>}
               </div>
             </div>
           </Reveal>

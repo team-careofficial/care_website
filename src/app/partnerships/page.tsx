@@ -17,7 +17,7 @@ export default function Partnerships() {
               <Reveal as="li" key={p.key} delay={i * 0.04}>
                 <Link href={`/contact?topic=${p.key}`} className="group grid grid-cols-12 items-center gap-4 py-8 transition-colors hover:bg-white/[0.03]">
                   <span className="mono col-span-2 text-mute sm:col-span-1">{String(i + 1).padStart(2, "0")}</span>
-                  <span className="col-span-10 text-3xl font-semibold tracking-[-0.03em] sm:col-span-5 sm:text-4xl">{p.title}</span>
+                  <span className="col-span-10 display text-lg sm:col-span-5 sm:text-xl">{p.title}</span>
                   <span className="col-span-10 col-start-3 text-soft sm:col-span-5 sm:col-start-auto">{p.text}</span>
                   <span className="hidden text-right text-2xl transition-transform group-hover:translate-x-2 sm:col-span-1 sm:block">→</span>
                 </Link>
