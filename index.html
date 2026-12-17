@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team C.A.R.E — Technology For Humanity</title>
+<meta name="description" content="Team C.A.R.E (Controlled Assistive Responsive Equipment) is a student research team from Bangladesh building the C.A.R.E Wheelchair, an AI and IoT smart wheelchair.">
+<meta property="og:title" content="Team C.A.R.E — Technology For Humanity">
+<meta property="og:description" content="Student-led assistive technology from Dhaka, Bangladesh. Home of the C.A.R.E smart wheelchair.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="theme-color" content="#0B005E">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fonts/montserrat-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ OPENING SEQUENCE ============ -->
+<div id="intro" aria-hidden="true">
+  <div class="sky"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
+  <img class="intro-mark" src="assets/mark.png" alt="">
+  <p class="intro-line"><span>a student research team</span><span>from Bangladesh presents</span></p>
+  <button class="intro-skip" type="button">Skip</button>
+</div>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#top" aria-label="Team C.A.R.E home"><img src="assets/logo.png" alt="Team C.A.R.E"></a>
+  <nav class="nav-links" id="navLinks" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#awards">Achievements</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#news">News</a>
+    <a href="#team">Team</a>
+    <a href="#contact" class="nav-cta">Join Us</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="sky"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span><span class="cloud c4"></span></div>
+  <div class="flyers" aria-hidden="true">
+    <img src="assets/mark.png" alt=""><img src="assets/mark.png" alt=""><img src="assets/mark.png" alt="">
+  </div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="rule" data-reveal="wipe"></span>
+      <p class="kicker" data-reveal="rise">Team C.A.R.E presents</p>
+      <h1 class="hero-title">
+        <span class="line" data-reveal="wipe"><span>Technology</span></span>
+        <span class="strip-wrap" data-reveal="wipe" style="--d:.15s"><span class="strip torn" data-edges="tblr">For Humanity</span></span>
+      </h1>
+      <p class="hero-sub" data-reveal="rise" style="--d:.35s">
+        <strong>Controlled Assistive Responsive Equipment.</strong> A student research team from Dhaka building affordable AI and IoT assistive technology, led by the C.A.R.E smart wheelchair.
+      </p>
+      <div class="hero-actions" data-reveal="rise" style="--d:.5s">
+        <a class="btn btn-solid" href="#projects">Our projects</a>
+        <a class="btn btn-line" href="#about">Discover more</a>
+      </div>
+      <span class="rule" data-reveal="wipe" style="--d:.2s"></span>
+    </div>
+    <figure class="hero-map" data-reveal="map">
+      <svg id="bdMap" role="img" aria-label="Map of Bangladesh with Dhaka marked"></svg>
+      <figcaption class="map-tag"><b>Dhaka</b>Where C.A.R.E is built</figcaption>
+    </figure>
+  </div>
+  <a class="scroll-cue" href="#about" aria-label="Scroll to about">Scroll</a>
+</section>
+
+<!-- ============ 01 ABOUT ============ -->
+<section class="sec paper torn-sec" id="about">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">01</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Introduction</span></h2>
+    </header>
+    <div class="collage">
+      <div class="collage-text torn navy" data-edges="tblr" data-reveal="fly-left">
+        <p class="eyebrow">Who we are</p>
+        <p class="lead">Team C.A.R.E is Bangladesh's first nationally and internationally recognised student-led assistive technology innovation team.</p>
+        <p>Formed by students from Notre Dame College and Adamjee Cantonment College, Dhaka, we build intelligent and affordable solutions for physically challenged people.</p>
+        <p>Our flagship, the <em>C.A.R.E Wheelchair</em>, is an AI and IoT smart wheelchair designed to improve mobility, safety and independence.</p>
+        <a class="link-arrow" href="#awards">Our achievements</a>
+      </div>
+      <div class="collage-media" data-reveal="fly-right">
+        <div class="video-card torn" data-edges="tblr">
+          <video id="careVideo" src="videos/care-video.mp4" controls playsinline preload="metadata"></video>
+          <div class="video-fallback">
+            <img src="assets/logo-white.png" alt="">
+            <p>Smart. Independent. Empowering.</p>
+            <a class="btn btn-light" href="https://www.youtube.com/@teamcare" target="_blank" rel="noopener">Watch on YouTube</a>
+          </div>
+        </div>
+        <p class="caption">The C.A.R.E Wheelchair — Smart. Independent. Empowering.</p>
+      </div>
+      <blockquote class="origin torn" data-edges="tblr" data-reveal="rise">
+        <p class="eyebrow">Where it started</p>
+        <p>The C.A.R.E Wheelchair began in 2025, after we saw the everyday mobility struggles of a paralysed family member.</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 WHAT WE DO ============ -->
+<section class="sec sky-sec torn-sec" id="what">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">02</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>What we do</span></h2>
+      <p class="sec-intro" data-reveal="rise">Research. Innovate. Develop. Empower. Four steps from a real problem to a device in someone's home.</p>
+    </header>
+    <div class="pillars" id="pillars"></div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats-band torn-sec" aria-label="Team C.A.R.E in numbers">
+  <div class="wrap">
+    <div class="stats" id="stats"></div>
+    <p class="stats-tag">Smart. <span>Independent.</span> Empowering.</p>
+  </div>
+</section>
+
+<!-- ============ 03 PROJECTS ============ -->
+<section class="sec paper torn-sec" id="projects">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">03</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>The C.A.R.E Wheelchair</span></h2>
+      <p class="sec-intro" data-reveal="rise">Three generations in two years. Each version answers what the last one could not do.</p>
+    </header>
+    <div class="versions" id="versions"></div>
+
+    <h3 class="sub-title" data-reveal="rise">Beyond the wheelchair</h3>
+    <div class="projects" id="projectList"></div>
+  </div>
+  <div class="marquee torn" data-edges="tb" aria-label="Features"><div class="marquee-track" id="marquee"></div></div>
+</section>
+
+<!-- ============ 04 ACHIEVEMENTS ============ -->
+<section class="sec sky-sec torn-sec" id="awards">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">04</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Recognition</span></h2>
+      <p class="sec-intro" data-reveal="rise">From Dhaka to stages across Asia and Europe. 20+ national and international awards.</p>
+    </header>
+    <figure class="world" data-reveal="flights">
+      <svg id="regionMap" role="img" aria-label="Map showing awards in Taiwan, Malaysia and Turkey"></svg>
+    </figure>
+    <div class="award-filter" role="tablist" aria-label="Filter awards">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="chip" data-filter="International" role="tab" aria-selected="false">International</button>
+      <button class="chip" data-filter="National" role="tab" aria-selected="false">National</button>
+    </div>
+    <div class="awards" id="awardList"></div>
+  </div>
+</section>
+
+<!-- ============ 05 ROADMAP ============ -->
+<section class="sec paper torn-sec" id="roadmap">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">05</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Our journey</span></h2>
+      <p class="sec-intro" data-reveal="rise">From the first prototype in May 2025 to a research lab of our own.</p>
+    </header>
+    <div class="timeline" id="timeline">
+      <div class="tl-line"><span class="tl-fill"></span><img class="tl-rider" src="assets/mark.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 NEWS ============ -->
+<section class="sec sky-sec torn-sec" id="news">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">06</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Latest news</span></h2>
+    </header>
+    <div class="clippings" id="newsList"></div>
+  </div>
+</section>
+
+<!-- ============ 07 TEAM ============ -->
+<section class="sec paper torn-sec" id="team">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">07</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Meet the team</span></h2>
+      <p class="sec-intro" data-reveal="rise">Three students, one mission: technology that gives people their independence back.</p>
+    </header>
+    <div class="team" id="teamList"></div>
+  </div>
+</section>
+
+<!-- ============ 08 CONTACT ============ -->
+<section class="sec sky-sec torn-sec" id="contact">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="sec-num" data-reveal="rise">08</span>
+      <h2 class="sec-title" data-reveal="wipe"><span>Let's work together</span></h2>
+      <p class="sec-intro" data-reveal="rise">Collaborate, sponsor our research, or join the team. We'd love to hear from you.</p>
+    </header>
+    <div class="contact">
+      <div class="contact-card torn navy" data-edges="tblr" data-reveal="fly-left">
+        <dl>
+          <div><dt>Email</dt><dd><a id="cEmail" href="#"></a></dd></div>
+          <div><dt>Location</dt><dd id="cLoc"></dd></div>
+          <div><dt>Social</dt><dd id="cHandle"></dd></div>
+        </dl>
+        <div class="socials" id="cSocials"></div>
+      </div>
+      <form class="contact-form" id="contactForm" data-reveal="fly-right" novalidate>
+        <div class="row">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Purpose
+          <select name="purpose" required>
+            <option value="" disabled selected>Choose one</option>
+            <option>Collaboration</option><option>Join Team</option><option>Sponsorship</option>
+            <option>Media / Press</option><option>General Inquiry</option>
+          </select>
+        </label>
+        <label>Subject<input name="subject" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn btn-solid" type="submit">Send message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer torn-sec">
+  <div class="wrap footer-inner">
+    <div>
+      <img class="footer-logo" src="assets/logo-white.png" alt="Team C.A.R.E">
+      <p>Research team · Bangladesh. Building affordable assistive technology for people with disabilities.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#awards">Achievements</a>
+      <a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="socials" id="fSocials"></div>
+  </div>
+  <p class="copy">© <span id="year">2026</span> Team C.A.R.E · Technology For Humanity</p>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
