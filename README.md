@@ -1,33 +1,27 @@
-# Team C.A.R.E — Website
+# QUBE Ventures Limited — Official Website
 
-Official website of **Team C.A.R.E** (Controlled Assistive Responsive Equipment), a student research team from Dhaka, Bangladesh.
+Next.js 15 · TypeScript · Tailwind CSS 4 · Framer Motion. Deploys to Vercel with no extra configuration.
 
-A static site in plain HTML, CSS and JavaScript. No build step, so Vercel serves it as it is.
+## Edit content
+Everything lives in `src/content/site.ts`: ventures and their status, C.A.R.E. features, research areas, recognition, founders, news articles, partnership pathways, email and social links.
 
-## Update content
+- **Venture status:** set `status` to `"Active"`, `"In development"` or `"Planned"`.
+- **Photos & video:** put files in `public/media/` and set the path in `MEDIA` (e.g. `careImage: "/media/care-hero.jpg"`). Empty slots show a clearly labelled placeholder.
+- **Founder portraits:** placeholders are shown until portraits are added.
+- **Email & socials:** fill `SITE.email` and `SITE.socials`. Empty values are hidden.
 
-All text lives in **`js/data.js`**: stats, projects, awards, roadmap, news, team and contact details. Edit that file and push. Vercel redeploys on its own.
+## Contact form
+`/api/contact` validates input, blocks bots (honeypot + rate limit) and forwards messages. Set **one** of these in Vercel → Settings → Environment Variables (see `.env.example`):
+- `CONTACT_WEBHOOK_URL` (Formspree, Make, Zapier, Slack…), or
+- `RESEND_API_KEY` + `CONTACT_TO_EMAIL` (+ optional `CONTACT_FROM_EMAIL`).
 
-- **Team photos:** put the image in `assets/team/` and set `photo: "assets/team/name.jpg"` for that member.
-- **Wheelchair video:** add the file as `videos/care-video.mp4`. Until it exists, the video card shows a "Watch on YouTube" button.
-- **Awards:** add an object to `awards`. Set `featured: true` on the one that gets the large card.
+Until one is set, the form tells visitors the inbox is being set up. Also set `NEXT_PUBLIC_SITE_URL` to the live domain for SEO.
 
-## Files
-
-| Path | What it is |
-|---|---|
-| `index.html` | Page structure |
-| `css/style.css` | All styling |
-| `js/data.js` | Site content |
-| `js/main.js` | Rendering, animations, map, form |
-| `js/maps.js` | Map shapes (generated from Natural Earth) |
-| `assets/` | Logo, wheelchair mark |
-| `fonts/` | Self-hosted Montserrat, Source Serif 4, Chakra Petch (OFL) |
-
-## Run locally
-
+## Commands
 ```
-python3 -m http.server 8000
+npm install
+npm run dev        # local development
+npm run lint
+npm run typecheck
+npm run build
 ```
-
-Then open http://localhost:8000.
